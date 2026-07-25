@@ -1,0 +1,9 @@
+This project does not use Python requirements.
+
+Project prerequisites for anyone cloning this repository:
+- Node.js 18+
+- npm 10+
+- Git
+
+Install project dependencies with:
+npm install

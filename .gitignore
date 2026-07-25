@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.tmp_pdf_previews/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
